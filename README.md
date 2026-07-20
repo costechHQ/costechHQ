@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**costechHQ/costechHQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <!-- Amber CRT header -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0A0A0A&height=180&section=header&text=TERMINAL%20SESSION&fontSize=45&fontColor=FFB000&fontAlignY=55" />
 
-Here are some ideas to get you started:
+  <br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=36&duration=2000&pause=600&color=FFB000&center=true&vCenter=true&width=550&lines=SOFTWARE+ENGINEER;ETHICAL+HACKER;PENETRATION+TESTER;RED+TEAM+OPERATOR" alt="typing" />
+
+  <br>
+
+  <img src="https://img.shields.io/badge/TERMINAL_ID-0x7A3F-FFB000?style=flat-square&labelColor=1a1a1a&color=FFB000" />
+  <img src="https://img.shields.io/badge/SECURITY_LEVEL-CLASSIFIED-FFB000?style=flat-square&labelColor=1a1a1a&color=FFB000" />
+
+</div>
+
+---

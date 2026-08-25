@@ -5,7 +5,7 @@
 
   <br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=36&duration=2000&pause=600&color=FFB000&center=true&vCenter=true&width=550&lines=SOFTWARE+ENGINEER;ETHICAL+HACKER;PENETRATION+TESTER;RED+TEAM+OPERATOR" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=36&duration=2000&pause=600&color=FFB000&center=true&vCenter=true&width=550&lines=SOFTWARE+ENGINEER;ETHICAL+HACKER;PENETRATION+TESTER" alt="typing" />
 
   <br>
 

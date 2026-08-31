@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0A0A0A&height=200&section=header&text=COSTechHQ&fontSize=70&fontColor=FFB000&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20DIGITAL%20PRODUCTS&descAlignY=65&descSize=14&descColor=FFCC66&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0A0A0A&height=200&section=header&text=COSTECHQ&fontSize=70&fontColor=FFB000&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20DIGITAL%20PRODUCTS&descAlignY=65&descSize=14&descColor=FFCC66&animation=fadeIn" />
+
+<br />
+
+
 
 <br />
 
